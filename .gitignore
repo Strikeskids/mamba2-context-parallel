@@ -1,2 +1,4 @@
 kraken
 Triton-distributed
+__pycache__/
+*.py[cod]
